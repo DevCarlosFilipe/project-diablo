@@ -10,35 +10,15 @@ config_version=5
 
 [application]
 
-config/name="Project Diablo"
-run/main_scene="res://main.tscn"
+config/name="PROJECT DIABLO"
+run/main_scene="res://scenes/world/main.tscn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
 
 [autoload]
 
-InputSettings="*uid://dhvle0ff8fde3"
-
-[display]
-
-window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
-
-[gui]
-
-common/auto_focus_strategy=1
-
-[input_devices]
-
-joypads/ignore_joypad_on_unfocused_application=true
-
-[physics]
-
-3d/physics_engine="Jolt Physics"
+InputSettings="*res://autoload/input_settings.gd"
 
 [rendering]
 
-rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
-lights_and_shadows/multi_bounce_occlusion/enabled=true
